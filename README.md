@@ -4,6 +4,7 @@ Public downloads and update metadata for **Tapegram**, a desktop music player fo
 The source code is private; this repository holds only what is distributed.
 
 - **Download:** the newest version is on the [Releases](../../releases/latest) page (`Tapegram_<version>_aarch64.dmg`, macOS 15 or later, Apple silicon).
+- **Intel Macs:** `Tapegram_1.0.3_x86_64.dmg` on the [1.0.3 release](../../releases/tag/v1.0.3) page, macOS 14 or later.
 - **Updates:** Tapegram checks `releases/latest/download/latest.json` here by itself, about every three hours, and installs
   signed updates. No GitHub account, token or sign-in is needed, and the app sends nothing but the request for that file.
 - **What changed:** [CHANGELOG.md](CHANGELOG.md), and *Settings → About → Update history* in the app.
